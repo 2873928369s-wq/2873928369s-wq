@@ -1,0 +1,16 @@
+# Agent Skills
+
+Curated agent skills in the standard `SKILL.md` format, organized by category.
+Each skill is reviewed, filtered, and rewritten in plain form before publishing.
+No credentials, no private data — just skills.
+
+## Collections
+
+| Collection | What is inside | Install |
+|---|---|---|
+| [agent-skills-search](https://github.com/2873928369s-wq/agent-skills-search) | Searching public discussion on X | `npx skills add 2873928369s-wq/agent-skills-search` |
+| [agent-skills-engineering](https://github.com/2873928369s-wq/agent-skills-engineering) | Test-first loop, thin-slice delivery, five-axis review | `npx skills add 2873928369s-wq/agent-skills-engineering` |
+
+New categories are added as more skills pass review.
+
+<sub>Skills are adapted from MIT-licensed sources; see each repository's LICENSE.</sub>
