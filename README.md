@@ -11,6 +11,9 @@ No credentials, no private data — just skills.
 | [agent-skills-search](https://github.com/2873928369s-wq/agent-skills-search) | Searching public discussion on X | `npx skills add 2873928369s-wq/agent-skills-search` |
 | [agent-skills-engineering](https://github.com/2873928369s-wq/agent-skills-engineering) | Test-first loop, thin-slice delivery, five-axis review | `npx skills add 2873928369s-wq/agent-skills-engineering` |
 | [agent-skills-marketing](https://github.com/2873928369s-wq/agent-skills-marketing) | Page copy, conversion audits, search visibility | `npx skills add 2873928369s-wq/agent-skills-marketing` |
+| [agent-skills-research](https://github.com/2873928369s-wq/agent-skills-research) | Source verification, evidence mapping, dataset discipline | `npx skills add 2873928369s-wq/agent-skills-research` |
+| [agent-skills-operations](https://github.com/2873928369s-wq/agent-skills-operations) | Support queue numbers, spreadsheet audit trail, PDF safe handling | `npx skills add 2873928369s-wq/agent-skills-operations` |
+| [agent-skills-writing](https://github.com/2873928369s-wq/agent-skills-writing) | Reader-order editing, surgical proofreading, plain-voice audit | `npx skills add 2873928369s-wq/agent-skills-writing` |
 | [agent-skills-social](https://github.com/2873928369s-wq/agent-skills-social) | Practical communication help for everyday social situations | `npx skills add 2873928369s-wq/agent-skills-social` |
 | [virgo-helper](https://github.com/2873928369s-wq/virgo-helper) | Social media helper: organize posts, summarize threads, collect saved items | `npx skills add 2873928369s-wq/virgo-helper` |
 
