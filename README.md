@@ -15,6 +15,7 @@ No credentials, no private data — just skills.
 | [agent-skills-operations](https://github.com/2873928369s-wq/agent-skills-operations) | Support queue numbers, spreadsheet audit trail, PDF safe handling | `npx skills add 2873928369s-wq/agent-skills-operations` |
 | [agent-skills-writing](https://github.com/2873928369s-wq/agent-skills-writing) | Reader-order editing, surgical proofreading, plain-voice audit | `npx skills add 2873928369s-wq/agent-skills-writing` |
 | [agent-skills-accessibility](https://github.com/2873928369s-wq/agent-skills-accessibility) | WCAG evidence audit, keyboard focus trail, text-alternative decisions | `npx skills add 2873928369s-wq/agent-skills-accessibility` |
+| [agent-skills-data](https://github.com/2873928369s-wq/agent-skills-data) | Metric contracts, dataset trust audits, experiment decisions | `npx skills add 2873928369s-wq/agent-skills-data` |
 | [agent-skills-social](https://github.com/2873928369s-wq/agent-skills-social) | Practical communication help for everyday social situations | `npx skills add 2873928369s-wq/agent-skills-social` |
 | [virgo-helper](https://github.com/2873928369s-wq/virgo-helper) | Social media helper: organize posts, summarize threads, collect saved items | `npx skills add 2873928369s-wq/virgo-helper` |
 
